@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="AITradingCopilot.Agents/AITradingCopilot.Agents.csproj" />
+  <Project Path="AITradingCopilot.Api/AITradingCopilot.Api.csproj" />
+  <Project Path="AITradingCopilot.Core/AITradingCopilot.Core.csproj" />
+  <Project Path="AITradingCopilot.Infrastructure/AITradingCopilot.Infrastructure.csproj" />
+</Solution>

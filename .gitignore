@@ -1,0 +1,25 @@
+bin/
+obj/
+.vs/
+.vscode/
+
+# Database
+*.db
+*.db-shm
+*.db-wal
+
+# Logs
+logs/
+*.log
+
+# secrets
+appsettings.json
+credentials.json
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# angular
+node_modules/
+dist/
