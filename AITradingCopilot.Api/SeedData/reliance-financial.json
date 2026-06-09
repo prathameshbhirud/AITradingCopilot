@@ -1,0 +1,27 @@
+{
+  "symbol": "RELIANCE",
+
+  "revenueGrowth": 18.2,
+  "profitGrowth": 15.6,
+  "freeCashFlowGrowth": 12.4,
+
+  "operatingMargin": 21.3,
+  "netMargin": 14.1,
+
+  "roe": 17.8,
+  "roce": 19.4,
+
+  "debtToEquity": 0.38,
+  "currentRatio": 1.9,
+
+  "marketCap": 2450000000000,
+
+  "pe": 24.5,
+  "forwardPE": 21.8,
+
+  "priceToBook": 2.3,
+
+  "evebitda": 11.2,
+
+  "priceToSales": 1.8
+}

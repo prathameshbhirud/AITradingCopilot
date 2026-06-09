@@ -19,4 +19,9 @@
     <ProjectReference Include="..\AITradingCopilot.Agents\AITradingCopilot.Agents.csproj" />
   </ItemGroup>
 
+  <ItemGroup>
+    <None Update="SeedData\*.json">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </None>
+  </ItemGroup>
 </Project>
