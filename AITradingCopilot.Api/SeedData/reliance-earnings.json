@@ -1,0 +1,49 @@
+{
+  "symbol": "RELIANCE",
+  "reports": [
+    {
+      "reportDate": "2025-03-31",
+      "revenue": 245000,
+      "revenueSurprise": 4.2,
+      "eps": 22.5,
+      "epsSurprise": 6.1,
+      "stockReaction": 3.2,
+      "commentary": "Strong retail and telecom growth",
+      "guidanceRaised": true,
+      "guidanceLowered": false
+    },
+    {
+      "reportDate": "2024-12-31",
+      "revenue": 238000,
+      "revenueSurprise": 3.5,
+      "eps": 21.1,
+      "epsSurprise": 5.8,
+      "stockReaction": 2.1,
+      "commentary": "Jio continued strong subscriber growth",
+      "guidanceRaised": true,
+      "guidanceLowered": false
+    },
+    {
+      "reportDate": "2024-09-30",
+      "revenue": 232000,
+      "revenueSurprise": 2.8,
+      "eps": 20.4,
+      "epsSurprise": 4.9,
+      "stockReaction": 1.8,
+      "commentary": "Retail margins improved",
+      "guidanceRaised": false,
+      "guidanceLowered": false
+    },
+    {
+      "reportDate": "2024-06-30",
+      "revenue": 228000,
+      "revenueSurprise": 3.1,
+      "eps": 19.7,
+      "epsSurprise": 4.3,
+      "stockReaction": 2.4,
+      "commentary": "Energy segment stable",
+      "guidanceRaised": false,
+      "guidanceLowered": false
+    }
+  ]
+}

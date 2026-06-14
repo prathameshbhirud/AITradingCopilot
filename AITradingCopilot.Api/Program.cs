@@ -29,6 +29,10 @@ app.MapMarketDataEndpoints();
 app.MapTechnicalEndpoints();
 app.MapRiskEndpoints();
 app.MapFinancialEndpoints();
+app.MapValuationEndpoints();
+app.MapEarningsEndpoints();
+app.MapResearchEndpoints();
+app.MapResearchReportEndpoints();
 
 app.UseSwagger();
 app.UseSwaggerUI();
